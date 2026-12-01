@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PatentLens | Illustrated patent search cases</title>
+  <meta name="description" content="Explore the PatentLens illustrated patent search case in English or Simplified Chinese.">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5f5ef; color: #152c24; font: 1rem/1.55 "Source Sans 3", system-ui, sans-serif; }
+    main { max-width: 58rem; margin-inline: auto; padding: clamp(2rem, 7vw, 6rem) clamp(1.25rem, 5vw, 3rem); }
+    header { border-bottom: 1px solid #b3c5b9; padding-bottom: 1.5rem; }
+    .product { margin: 0 0 .65rem; font-weight: 700; color: #2c634c; }
+    h1 { margin: 0; font: 500 clamp(2rem, 6vw, 3.8rem)/1.07 "Instrument Serif", Georgia, serif; }
+    header p:last-child { max-width: 45ch; margin-bottom: 0; }
+    nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1.5rem; }
+    nav a { background: white; border: 1px solid #b3c5b9; border-radius: .5rem; color: #184b37; display: grid; gap: .35rem; padding: 1.2rem; text-decoration: none; }
+    nav a:hover { border-color: #184b37; }
+    nav a:focus-visible { outline: 2px solid #184b37; outline-offset: 3px; }
+    nav strong { font-size: 1.15rem; text-decoration: underline; text-underline-offset: .2em; }
+    nav span { color: #384c43; }
+    footer { display: grid; gap: .5rem; color: #384c43; font-size: .92rem; }
+    footer p { margin: 0; }
+    footer a { color: #184b37; }
+    @media (max-width: 34rem) { nav { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="product">PatentLens</p>
+      <h1>Illustrated patent search cases</h1>
+      <p lang="zh-CN">查看从产品线索到专利检索、附图对比和人工复核的完整示例。</p>
+    </header>
+    <nav aria-label="Case language">
+      <a href="./synthetic-cable-clip-en.html" hreflang="en">
+        <strong>Read the English case</strong>
+        <span>ArcClip patent search and comparison</span>
+      </a>
+      <a href="./synthetic-cable-clip.html" lang="zh-CN" hreflang="zh-CN">
+        <strong>查看简体中文案例</strong>
+        <span>桌面理线夹专利检索与对比</span>
+      </a>
+    </nav>
+    <footer>
+      <p>The cases use fictional products and patent records.</p>
+      <p lang="zh-CN">案例中的产品和专利记录均为虚构。</p>
+      <p><a href="https://github.com/PDBen-Auto/patentlens-product-search-skill">PatentLens on GitHub</a></p>
+    </footer>
+  </main>
+</body>
+</html>
