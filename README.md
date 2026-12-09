@@ -1,5 +1,20 @@
 # PatentLens Product Search Skill
 
+<!-- product-guide:20261209:start -->
+
+## Choose this workflow
+
+### `patentlens-product-search`
+
+For product and IP researchers: compare patent candidates with original drawings or claims in an editable review, beyond a keyword hit list.
+
+**Worked result and limits.** Fictional ArcClip cable-clip case: product views → patent candidates → drawing or claim comparison → editable review; not legal advice or FTO clearance.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/patentlens-product-search-skill/blob/main/SKILL.md) · [English case](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip-en.html) · [Chinese case](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 Start with a public product URL and turn patent search leads into a comparison a product or engineering team can review. Use it during product discovery, design review, supplier evidence checks, or preparation for patent counsel.

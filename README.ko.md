@@ -1,5 +1,20 @@
 # PatentLens 제품 링크 기반 특허 조사
 
+<!-- product-guide:20261209:start -->
+
+## 워크플로 선택 기준
+
+### `patentlens-product-search`
+
+제품·지식재산 조사자를 위해 키워드 결과 목록에 후보 특허와 원도면·청구항의 편집 가능한 비교를 더합니다.
+
+**사례 결과와 제한.** 가상 ArcClip 사례: 제품 뷰→후보 특허→도면·청구항 비교→편집 가능한 검토. 법률 의견·FTO 판단이 아닙니다.
+
+[공식 Skill 경로](https://github.com/PDBen-Auto/patentlens-product-search-skill/blob/main/SKILL.md) · [영어 사례](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip-en.html) · [중국어 사례](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 ## 해결하는 문제

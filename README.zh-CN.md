@@ -1,5 +1,20 @@
 # PatentLens Product Search Skill
 
+<!-- product-guide:20261209:start -->
+
+## 如何选择此工作流
+
+### `patentlens-product-search`
+
+面向产品与知识产权研究者：比关键词命中列表多提供候选专利、原始附图或权利要求的可编辑比对。
+
+**案例结果及限制.** 虚构 ArcClip 理线夹案例：产品视图→候选专利→附图或权利要求比较→可编辑审阅；不是法律意见或 FTO 结论。
+
+[正式 Skill 入口](https://github.com/PDBen-Auto/patentlens-product-search-skill/blob/main/SKILL.md) · [英文案例](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip-en.html) · [中文案例](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 从一个公开产品链接出发，整理可能相关的专利，并把产品图、专利图纸或权利要求、基本信息和检索缺口放在同一份报告中，供产品经理与研发人员人工判断。

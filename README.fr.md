@@ -1,5 +1,20 @@
 # PatentLens : recherche de brevets à partir d'un produit
 
+<!-- product-guide:20261209:start -->
+
+## Choisir ce workflow
+
+### `patentlens-product-search`
+
+Pour la recherche produit et PI : comparer candidats, dessins originaux ou revendications dans un rapport modifiable, au-delà des mots-clés.
+
+**Résultat du cas et limites.** ArcClip fictif : vues produit → brevets candidats → dessins ou revendications → rapport modifiable ; ni avis juridique ni validation FTO.
+
+[Entrée officielle du Skill](https://github.com/PDBen-Auto/patentlens-product-search-skill/blob/main/SKILL.md) · [Cas en anglais](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip-en.html) · [Cas en chinois](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 ## Utilité

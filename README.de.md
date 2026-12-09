@@ -1,5 +1,20 @@
 # PatentLens für die Patentrecherche ab Produktlink
 
+<!-- product-guide:20261209:start -->
+
+## Wann dieser Workflow passt
+
+### `patentlens-product-search`
+
+Für Produkt- und IP-Recherche: Patentkandidaten werden mit Originalzeichnungen oder Ansprüchen in bearbeitbaren Berichten verglichen.
+
+**Fallergebnis und Grenzen.** Fiktiver ArcClip: Produktansichten → Patentkandidaten → Zeichnungs-/Anspruchsvergleich → bearbeitbare Prüfung; keine Rechtsberatung oder FTO-Freigabe.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/patentlens-product-search-skill/blob/main/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip-en.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 ## Einsatz

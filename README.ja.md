@@ -1,5 +1,20 @@
 # PatentLens 製品からの特許候補調査
 
+<!-- product-guide:20261209:start -->
+
+## このワークフローを選ぶ理由
+
+### `patentlens-product-search`
+
+製品・知財調査向け。キーワード一覧に加え、候補特許を原図・請求項と照合し、編集可能な資料にします。
+
+**事例の結果と制約.** 架空の ArcClip 例：製品図→候補特許→図・請求項比較→編集可能なレビュー。法律意見や FTO 判断ではありません。
+
+[正式な Skill 入口](https://github.com/PDBen-Auto/patentlens-product-search-skill/blob/main/SKILL.md) · [英語の事例](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip-en.html) · [中国語の事例](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 ## できること

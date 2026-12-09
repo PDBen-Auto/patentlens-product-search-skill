@@ -1,5 +1,20 @@
 # PatentLens: búsqueda de patentes desde un enlace de producto
 
+<!-- product-guide:20261209:start -->
+
+## Cuándo elegir este flujo
+
+### `patentlens-product-search`
+
+Para investigación de producto y PI: compara candidatos con dibujos originales o reivindicaciones en un informe editable, además de listar coincidencias.
+
+**Resultado y límites del caso.** ArcClip ficticio: vistas → candidatos → dibujos o reivindicaciones → revisión editable; sin asesoría legal ni autorización FTO.
+
+[Entrada oficial del Skill](https://github.com/PDBen-Auto/patentlens-product-search-skill/blob/main/SKILL.md) · [Caso en inglés](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip-en.html) · [Caso en chino](https://pdben-auto.github.io/patentlens-product-search-skill/synthetic-cable-clip.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md)
 
 ## Para qué sirve
